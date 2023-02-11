@@ -84,6 +84,7 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 ## General Recommendations
 
 * Create issue / comment existing issue / assign the issue to yourself before attempting a listed task.
+* Create a new branch with a descriptive name for the task.
 * The [Documented] label suggests the task should be well documented for quick report composing and study purpose.
 * Leave the finishing date when marking a task as done.
 
