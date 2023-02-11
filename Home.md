@@ -15,9 +15,12 @@ We will be working with PYNQ-Z2 and ZCU102 boards mainly, with Vitis-HLS and Viv
 
 ## Roadmap
 
-* BRAM-to-BRAM communication interface: PL side
+* BRAM-to-BRAM communication interface
 * Dataflow across FPGAs
-* 
+* Serial partition and deployment of NN on multi-FPGA system
+* NoC and network topology design
+* Network profiling and task-level partition of NN
+
 ## Timeline
 
 ## Progress
