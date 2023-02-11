@@ -1,3 +1,5 @@
+# MultiFPGA project
+
 ## Overview
 
 The MultiFPGA project aims to develop:
