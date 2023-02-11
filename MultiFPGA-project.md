@@ -63,7 +63,7 @@ The project is being completed as part of a course project for ECE8893 at Georgi
     - [ ] etc...
   - [ ] Implement/Migrate a neural network to our design in Stage 2.
   - [ ] On-board evaluation.
-  - [ ] 
+
 
 - [ ] Stage Three Report Composition `(Report Due: March 27)`
 
@@ -86,3 +86,5 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 * Create issue / comment existing issue / assign the issue to yourself before attempting a listed task.
 * The [Documented] label suggests the task should be well documented for quick report composing and study purpose.
 * Leave the finishing date when marking a task as done.
+
+All current schedules are not validated and subject to change.
