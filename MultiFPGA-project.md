@@ -23,13 +23,30 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 ## Timeline
 
-- [ ] Communication Interface between PL sides of boards `(Due: February 17)`
+- [ ] Communication Interface between PL sides of boards `(Impl Due: February 17)`
   - [ ] Explore and document board specifications of ZCU102 and PYNQ-Z2
   - [ ] Instantiate ZCU102 PL-Based 1G/10G Ethernet with SPF+ module
     - [ ] On-board test with simplest data transfer task
     - [ ] Finalize the above design as a memory kernel module
   - [ ] Performance evaluation
   - [ ] (Optional) Build PYNQ image for ZCU102
+  - [ ] (Optional) On-board test of PS-Based Ethernet
+
+- [ ] Stage One Report Composition `(Report Due: February 20)`
+
+- [ ] Dataflow across FPGAs `(Impl Due: February 21)`
+  - [ ] Implement and test consecutive dataflow across boards.
+  - [ ] Bottleneck analysis and performance estimation: should be documented.
+  - [ ] Integrate layers implemented in Lab2 with the above dataflow.
+    * Fixed weights and structures
+  - [ ] Modify the design to support consecutive input data.
+    * Fixed weights and structures
+  - [ ] Performance evaluation
+  - [ ] (Optional) Weight-loading strategy design.
+  - [ ] (Optional) On-board performance evaluation module design.
+
+- [ ] Stage Two Report Composition `(Report Due: February 27)`
+
 
 
 
