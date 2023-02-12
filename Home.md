@@ -6,7 +6,7 @@ The MultiFPGA project aims to develop:
 
     1. Design Methodology
     2. Low Latency & High Bandwidth Interface
-    3. Neural Network Layers
+    3. Neural Network Layers Implementation
     4. Communication Patterns
 
 for efficiently deploying neural networks on a multi-FPGA system with minimal performance loss.
