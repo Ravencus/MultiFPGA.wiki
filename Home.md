@@ -42,6 +42,7 @@ The project is being completed as part of a course project for ECE8893 at Georgi
   - [ ] Implement and test consecutive dataflow across boards.
     * Aurora IP for SFP+ interface
     * (Optional) FMC connector
+    * (Optional) SMA connector
   - [ ] Bottleneck analysis and performance estimation. [Documented]
   - [ ] Integrate layers implemented in Lab2 with the above dataflow.
     * Fixed weights and structures
