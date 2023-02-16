@@ -30,6 +30,7 @@ The project is being completed as part of a course project for ECE8893 at Georgi
   - [ ] Instantiate Aurora 64/66B IP to enable communication.
     - [ ] On-board test with simplest data transfer task
     - [ ] Finalize the above design as a memory kernel module
+    - [ ] Loopback test if connector is available
   - [ ] (Optional) Instantiate ZCU102 PL-Based 1G/10G Ethernet with SPF+ module
   - [ ] Performance evaluation [Documented]
   - [ ] (Optional) Build PYNQ image for ZCU102
