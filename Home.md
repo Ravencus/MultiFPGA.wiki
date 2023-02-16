@@ -27,7 +27,7 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 - [ ] Stage One: Communication Interface between PL sides of boards `(Impl Due: February 17)`
   - [ ] Explore board specifications of ZCU102 and PYNQ-Z2 [Documented]
-  - [ ] Instantiate Aurora 64/66B IP to enable communication.
+  - [ ] Instantiate Aurora 64B/66B IP to enable communication.
     - [ ] On-board test with simplest data transfer task
     - [ ] Finalize the above design as a memory kernel module
     - [ ] Loopback test if connector is available
