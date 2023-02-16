@@ -27,9 +27,10 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 - [ ] Stage One: Communication Interface between PL sides of boards `(Impl Due: February 17)`
   - [ ] Explore board specifications of ZCU102 and PYNQ-Z2 [Documented]
-  - [ ] Instantiate ZCU102 PL-Based 1G/10G Ethernet with SPF+ module
+  - [ ] Instantiate Aurora 64/66B IP to enable communication.
     - [ ] On-board test with simplest data transfer task
     - [ ] Finalize the above design as a memory kernel module
+  - [ ] (Optional) Instantiate ZCU102 PL-Based 1G/10G Ethernet with SPF+ module
   - [ ] Performance evaluation [Documented]
   - [ ] (Optional) Build PYNQ image for ZCU102
   - [ ] (Optional) On-board test of PS-Based Ethernet
