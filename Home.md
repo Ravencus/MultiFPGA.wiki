@@ -38,14 +38,14 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 - [ ] Stage One Report Composition `(Report Due Update: February 25 <- 20)`
 
-- [ ] Stage Two: Dataflow across FPGAs `(Impl Due Update: February 25 <- 21)`
+- [ ] Stage Two: Dataflow across FPGAs `(Impl Due Update: February 28 <- 21)`
   - [ ] Simulation Methods Study: How to simulate/co-simulate the system? [Documented]
-  - [ ] Implement and test consecutive dataflow across boards.
+  - [ ] (Primary) Implement and test consecutive dataflow across boards.
     * Aurora IP for SFP+ interface
     * (Optional) FMC connector
     * (Optional) SMA connector
   - [ ] Bottleneck analysis and performance estimation. [Documented]
-  - [ ] Integrate layers implemented in Lab2 with the above dataflow.
+  - [ ] (Primary) Integrate layers implemented in Lab2 with the above dataflow.
     * Fixed weights and structures
   - [ ] Modify the design to support consecutive input data.
     * Fixed weights and structures
@@ -61,12 +61,12 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 - [ ] Stage Three: Deployment of a Complete Neural Network on a multi-FPGA system `(Impl Due: March 21)`
   - [ ] Simulation Methods Study: How to simulate/co-simulate the system? [Documented]
-  - [ ] Migrating Methodologies Study: software-hardware co-design [Documented]
+  - [ ] (Primary) Migrating Methodologies Study: software-hardware co-design [Documented]
     - [ ] Quantization
     - [ ] Pruning
     - [ ] Frame Dropping
     - [ ] etc...
-  - [ ] Implement/Migrate a neural network to our design in Stage 2.
+  - [ ] (Primary) Implement/Migrate a neural network to our design in Stage 2.
   - [ ] On-board evaluation.
 
 
@@ -76,7 +76,7 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 - [ ] (Optional) Stage Four: NoC design, Network Topology and Task-level Partition `(Impl Due: TBD)`
   - [ ] Design NoC module to handle complicated data transfer and sharing requests.
-  - [ ] Network topology design for advanced resource planning and task scheduling.
+  - [ ] (Primary) Network topology design for advanced resource planning and task scheduling.
   - [ ] Explore task-level partition. [Documented]
     * One large layer on multiple boards.
   - [ ] Explore model profiling. [Documented]
