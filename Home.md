@@ -25,20 +25,20 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 ## Timeline
 
-- [ ] Stage One: Communication Interface between PL sides of boards `(Impl Due: February 17)`
-  - [ ] Explore board specifications of ZCU102 and PYNQ-Z2 [Documented]
-  - [ ] Instantiate Aurora 64B/66B IP to enable communication.
-    - [ ] On-board test with simplest data transfer task
+- [x] Stage One: Communication Interface between PL sides of boards `(Impl Due: February 17)` `(Impl on Schedule)`
+  - [x] Explore board specifications of ZCU102 and PYNQ-Z2 [Documented]
+  - [x] Instantiate Aurora 64B/66B IP to enable communication. `[Assigned to Zihan Zheng][Feb 18: Impl merged]`
+    - [x] (Primary) On-board test with simplest data transfer task
     - [ ] Finalize the above design as a memory kernel module
     - [ ] Loopback test if connector is available
   - [ ] (Optional) Instantiate ZCU102 PL-Based 1G/10G Ethernet with SPF+ module
   - [ ] Performance evaluation [Documented]
-  - [ ] (Optional) Build PYNQ image for ZCU102
+  - [x] (Optional) Build PYNQ image for ZCU102 [skipped: Using Ubuntu on ZCU102 with PYNQ library]
   - [ ] (Optional) On-board test of PS-Based Ethernet
 
-- [ ] Stage One Report Composition `(Report Due: February 20)`
+- [ ] Stage One Report Composition `(Report Due Update: February 25 <- 20)`
 
-- [ ] Stage Two: Dataflow across FPGAs `(Impl Due: February 21)`
+- [ ] Stage Two: Dataflow across FPGAs `(Impl Due Update: February 25 <- 21)`
   - [ ] Simulation Methods Study: How to simulate/co-simulate the system? [Documented]
   - [ ] Implement and test consecutive dataflow across boards.
     * Aurora IP for SFP+ interface
