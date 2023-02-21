@@ -40,8 +40,8 @@ The project is being completed as part of a course project for ECE8893 at Georgi
 
 - [ ] Stage Two: Dataflow across FPGAs `(Impl Due Update: February 28 <- 21)`
   - [ ] Simulation Methods Study: How to simulate/co-simulate the system? [Documented]
-  - [ ] (Primary) Implement and test consecutive dataflow across boards.
-    * Aurora IP for SFP+ interface
+  - [x] (Primary) Implement and test consecutive dataflow across boards. `[Assigned to Zihan Zheng][Feb 20: Impl merged]`
+    [x] Aurora IP for SFP+ interface
     * (Optional) FMC connector
     * (Optional) SMA connector
   - [ ] Bottleneck analysis and performance estimation. [Documented]
